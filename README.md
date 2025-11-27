@@ -84,7 +84,7 @@ if __name__ == "__main__":
 
 ```python
 # example_usage.py
-from video_whisper_gpu import VideoWhisperTranscriber
+from video_processor import VideoWhisperTranscriber
 import os
 
 def example_single_video():
