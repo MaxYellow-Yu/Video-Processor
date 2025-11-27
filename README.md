@@ -36,7 +36,7 @@ pip install pandas
 pip install click
 ```
 
-## 系统要求检查脚本
+### 系统要求检查脚本
 
 ```python
 # check_system.py
